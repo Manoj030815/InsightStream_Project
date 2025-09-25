@@ -14,7 +14,7 @@ Node.js and npm: Make sure you have Node.js and npm installed on your machine. Y
 ## Clone the repository:
 
 Bash\
-`git clone https://github.com/dhilipft/InsightStream-Project.git`
+`git clone https://github.com/Manoj030815/InsightStream-Project.git`
 
 ## Navigate into the project directory:
 
